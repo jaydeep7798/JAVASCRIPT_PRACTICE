@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="p">InnerText is old</div>
+    <button id="btn">Change</button>
+    <script>
+        function changeText(){
+            let elememt = document.getElementById("p");
+            elememt.innerText ="New Text";
+        }
+        let elememt = document.getElementById("p");
+        document.getElementById("btn").addEventListener('click',()=>{
+            elememt.innerText ="InnerText is olds";
+            
+        })
+        
+    </script>
+</body>
+</html>

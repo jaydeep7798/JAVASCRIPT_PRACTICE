@@ -1,0 +1,18 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <button id="btnId">Click</button>
+        <script>
+            let debounceTimeOut;  // Fixed the typo here
+
+            document.getElementById("btnId").addEventListener('click', () => {  // 'click' should be lowercase
+                clearTimeout(debounceTimeOut);  // Clears any previous timeout
+
+                debounceTimeOut = setTimeout(() => {  // Assign the setTimeout result to debounceTimeOut
+                    alert("Button clicked..");
+                }, 3000);  // Set timeout delay (300ms)
+            });
+        </script>
+    </body>
+</html>

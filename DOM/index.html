@@ -1,0 +1,53 @@
+<!-- For the HTML template please prese ! + press Enter -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Example</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        #title {
+            color:darkkhaki;
+            font-family: Arial,sans-serif;
+            text-align: center;
+            padding:50px;
+        }
+        #button-container{
+            text-align: center;
+        }
+
+    </style> 
+</head>
+<body>
+    <h1 id="title" >"My First Example for Dom Manipulation"</h1>
+    <div id="button-container">
+        <button id="chaangeTextButton">Change Text</button>
+        <button id="addElementButton">Add to Element</button>
+    </div>
+    <div id="container"></div>
+    <div>
+        <h1 class="myclass">Counter</h1>
+        <div id="counterValue">0</div>
+        <button id="increment">Increment</button>
+        <button id="decrement">Decrement</button>
+        <button id="reset">Reset</button>
+    </div>
+    <div>
+        <h3>Getting All the Fruit List</h3>
+        <div class="fruit">Apple</div>
+        <div class="fruit">Banana</div>
+        <div class="fruit">Mango</div>
+        <div class="fruit">Orange</div>
+        <div id="container"></div>
+        <button id="GetAllFruits">Get All Fruits</button>
+    </div>
+    <div>
+        <p id="textToChange"> This is text before the <strong>inner HTML...</strong></p>
+        <button id="changeInnerHTML">Change HTML</button>
+        <button id="changeInnerText">Change Text</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

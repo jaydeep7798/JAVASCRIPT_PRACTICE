@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            width: 30%; /* Allows wrapping for responsiveness */
+            justify-content: space-between;
+            gap: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+        margin-bottom: 5px;
+        font-weight: bold;
+        }
+
+       input, textarea {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    
+    </style>
+</head>
+<body>
+    <h1>Sample Form validation</h1>
+    <form class="myform">
+        <label >User Name</label>
+        <input type="text" name ="username" id="username" placeholder="username" required>
+
+        <label >Email</label>
+        <input type="email" name ="email" id="email" placeholder="email" required>
+
+        <label >Contact No</label>
+        <input type="text" name ="contactno" id="conatctno" placeholder="contactno" required>
+
+        <label >City</label>
+        <input type="text" name ="city" id="city" placeholder="city" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="formResult"></p>
+
+    <script src="form.js"></script>
+</body>
+</html>
