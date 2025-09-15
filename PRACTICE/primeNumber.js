@@ -1,7 +1,7 @@
 function checkPrimeNumber(no){
     let count =0;
     for(let i =2;i<no;i++){
-        if(no % i  ==0){
+        if(no % i  == 0){
             count++;
         }
     }

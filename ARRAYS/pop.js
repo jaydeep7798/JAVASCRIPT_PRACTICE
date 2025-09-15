@@ -26,15 +26,15 @@
 let arrays =[1,2,3,4,5,6];
 arrays.push(10);
 //console.log(arrays);
-arrays.unshift(22); // add at the first 
+//arrays.unshift(22); // add at the first 
 arrays.slice(1,3);
-console.log(arrays.slice(1,3));
+//console.log(arrays.slice(1,3));
 // console.log(arrays);
-arrays.splice(-1,1);
-// console.log(arrays);
+arrays.splice(2,2,33);
+//console.log(arrays);
 
 arrays.sort((a,b)=>(b-a));
-// console.log(arrays);
+console.log(arrays);
 arrays.find(num=>num==2);
 // console.log(arrays.find(num=>num == 2));
 let ar =arrays.filter(num=>num%2===0);

@@ -10,3 +10,7 @@ function outer(){
 const counter = outer();
 counter();
 counter();
+counter();
+counter();
+counter();
+

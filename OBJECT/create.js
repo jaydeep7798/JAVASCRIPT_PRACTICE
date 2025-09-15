@@ -13,6 +13,8 @@ parrot.speak();
 Bird.fly();
 //Bird.speak();
 
+
+
 //======================================================================
 
 const person = {
@@ -21,8 +23,8 @@ const person = {
     }
 };
 
-const actualPerson =Object.create(person ,{
-    name: { value: 'John', enumerable: true }
+const actualPerson = Object.create(person ,{
+    name: { value: 'Jaydeep', enumerable: true }
 })
 
 actualPerson.greet();

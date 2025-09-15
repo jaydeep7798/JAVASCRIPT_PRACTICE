@@ -13,7 +13,7 @@
 
 
 function intPalindrome(num){
-    let rem =0;
+    let rem = 0;
     let t = num;
     while(num>0){
         rem = (rem * 10) +(num%10);
@@ -25,4 +25,5 @@ function intPalindrome(num){
         console.log("Its a not a palindrome");
     }
 }
-intPalindrome(1213);
+
+intPalindrome(121);

@@ -8,8 +8,8 @@ function duplicateElement(arr){
     }
 }
 let arr =[1,2,3,3,4,4,5,6,7,8,9,9];
-
 duplicateElement(arr);
+
 //---------------------------------------------------------------------------------------
 function uniqueElement(arr){
     

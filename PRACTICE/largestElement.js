@@ -14,7 +14,8 @@ function secondLargestElement(arr){
 
     let uniqueArr =[...new Set(arr)];
     uniqueArr.sort((a,b)=>(b-a));
-    console.log(uniqueArr);
+    const secondLargestNumber =uniqueArr[1];
+    console.log(secondLargestNumber);
 
 }
 secondLargestElement([1,2,3,3,88,55]);

@@ -7,6 +7,7 @@ const city ={
 
 const newObj = Object.entries(city);
 console.log(newObj);
+//Basically , the Object.entries will give you from the key value to array of array.
 
 console.log("===========================================================")
 //=======================================================================
@@ -40,6 +41,8 @@ console.log(newMap);
 console.log("===========================================================")
 const fromEntries =Object.fromEntries(filtereValue);
 console.log(fromEntries);
+
+//fromEntries will be the reverse the entries
 
 console.log("===========================================================")
 

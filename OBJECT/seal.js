@@ -1,18 +1,18 @@
 const college = {
-    name: 'MET'
+    name: 'SSBT'
   };
   Object.seal(college);
   
   // Attempt to add a new property
-  college.name = 'Bandra'; 
+  college.name = 'MET'; 
   console.log(college.name); 
   
   // Modify an existing property
-  college.name = 'MIT'; // This will succeed
+  college.name = 'Modified Value'; // This will succeed
   console.log(college.name); 
   
   // Attempt to delete a property
-  delete college.name; // This will fail silently
+  delete college.name; // This will fail silently beacuse as we are seal the object 
   console.log(college.name);
   
   // Check if the object is sealed
@@ -27,7 +27,7 @@ const college = {
 //Modification Allowed:
 
 // Existing properties can be modified (both value and writable status).
-// New properties cannot be added.
+// New properties cannot be added.or deleted
 // Existing properties cannot be deleted.
 // Configurable Status:
 
